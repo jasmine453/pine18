@@ -1,0 +1,21 @@
+{
+  "name": "tools",
+  "version": "1.0.0",
+  "description": "《菠萝18》的构建与自动化检查脚本",
+  "main": "play.js",
+  "scripts": {
+    "build": "bash ../build.sh",
+    "images": "bash optimize-images.sh",
+    "test:ui": "node ui.js",
+    "test:resume": "node resume.js",
+    "test:play": "node play.js good",
+    "test:endings": "node endings.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer-core": "^26.0.0"
+  }
+}

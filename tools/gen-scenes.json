@@ -1,0 +1,92 @@
+{
+  "notes": [
+    "场景图由图像模型生成，输出到 src/img/scene-<output_file>.jpg。",
+    "store / office / police 三条是生成当时留下的原始提示词。",
+    "其余七条（宿舍四个时段、收银台、评议会、工作室）是 2026-12-07 按现有成图还原的：重新生成能得到同构图同氛围的图，但不会与现有文件逐像素一致。",
+    "封面、每日过场、图标、证据底图、视频帧没有留下提示词，用途见 README 的「美术资源」一节。"
+  ],
+  "style": "Hand-drawn 2D anime illustration in the style of a Japanese TV anime key visual: clean ink line art, flat cel shading with soft gradients, richly painted background, cinematic lighting, subtle film grain. It must look like a real anime screenshot, not a flat vector diagram.",
+  "tail": "Vertical 9:20 composition. The bottom quarter of the image is plain empty floor, because a text panel will cover that part. No text, no letters, no numbers, no watermark, no logo.",
+  "requests": [
+    {
+      "label": "商场 · 菠萝授权店",
+      "output_file": "store",
+      "prompt": "A bright modern smartphone store inside a shopping mall. a 19-year-old Chinese female college student with shoulder-length straight black hair, wearing a slate-blue hoodie and carrying an orange canvas backpack stands in the foreground with her back to the viewer, looking at a white display table with three smartphones on small stands. On the right a store clerk in a dark apron stands behind the counter. Tall shelves with white phone boxes on both sides. Above, a large glowing black sign panel with a simple yellow pineapple icon. Soft cool-white lighting, clean light grey floor with gentle reflections.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "original"
+    },
+    {
+      "label": "学院 302 · 谈话",
+      "output_file": "office",
+      "prompt": "A university administrative office in the daytime. A middle-aged woman teacher with short black hair and glasses, wearing a light blue shirt, sits behind a wooden desk facing the viewer; a computer monitor, stacks of paper and a nameplate on the desk. a 19-year-old Chinese female college student with shoulder-length straight black hair, wearing a slate-blue hoodie and carrying an orange canvas backpack stands in the foreground with her back to the viewer, facing the teacher. On the left a window with venetian blinds letting in daylight, a round wall clock, a wall shelf with binders, a potted plant in the corner. Calm grey-green tones.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "original"
+    },
+    {
+      "label": "派出所 · 值班室",
+      "output_file": "police",
+      "prompt": "A police station duty room in a Chinese city, daytime, cool blue-white fluorescent light. A uniformed police officer in a dark navy uniform and peaked cap sits behind a long grey counter facing the viewer; a computer monitor and a logbook on the counter. a 19-year-old Chinese female college student with shoulder-length straight black hair, wearing a slate-blue hoodie and carrying an orange canvas backpack stands in the foreground with her back to the viewer. On the wall a plain dark blue sign plate without lettering, a round wall clock, a notice board with pinned papers, a window on the left. Calm blue-grey tones.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "original"
+    },
+    {
+      "label": "宿舍 · 熄灯前",
+      "output_file": "dormnight",
+      "prompt": "A small Chinese university dorm room at night, seen from inside the room. a 19-year-old Chinese female college student with shoulder-length straight black hair, wearing a slate-blue hoodie, sits at a wooden desk on the right with her back to the viewer, writing in an open notebook under a warm desk lamp; a smartphone lies on the desk beside the notebook. On the left a metal bunk bed with blue bedding. In the middle a large window with a deep blue night sky, a bright full moon and dark apartment blocks with a few lit windows, a beige curtain tied back to the left. On the left wall two wooden shelves with books and a cork board with small instant photos. An orange canvas backpack stands on the wooden floor next to the bed. Cool blue moonlight mixed with warm lamp light.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "reconstructed"
+    },
+    {
+      "label": "宿舍 · 深夜",
+      "output_file": "dormlate",
+      "prompt": "A small Chinese university dorm room late at night with the lights off. a 19-year-old Chinese female college student with shoulder-length straight black hair lies in the lower bunk bed under a pale blue duvet, holding her glowing smartphone up in both hands and staring at it with a worried face; she wears a light grey-blue t-shirt. On the right a dark desk with a switched-off desk lamp, a notebook and the edge of a monitor. The window shows a deep navy night sky with a full moon and a few distant city lights; a pale curtain hangs at the left of the window. Almost the whole room is in deep blue shadow, the phone screen is the only bright light.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "reconstructed"
+    },
+    {
+      "label": "宿舍 · 清晨",
+      "output_file": "dormmorning",
+      "prompt": "A small Chinese university dorm room in the early morning. a 19-year-old Chinese female college student with shoulder-length straight black hair, wearing a slate-blue hoodie, sits up in the lower bunk bed and looks down with a tired face at the smartphone glowing on the white duvet beside her. A metal bunk bed frame on the left with white pillows. On the right a wooden desk with a notebook, a pen and a grey desk lamp. A large window with sheer white curtains lets in pale cold morning light; the sky is washed-out white-blue. An orange canvas backpack stands on the wooden floor in the foreground. Cool desaturated blue-white tones, quiet flat lighting.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "reconstructed"
+    },
+    {
+      "label": "宿舍 · 下午",
+      "output_file": "dormafternoon",
+      "prompt": "A small Chinese university dorm room in the afternoon. a 19-year-old Chinese female college student with shoulder-length straight black hair, wearing a slate-blue hoodie, sits on a wooden chair at a light wooden desk by the window, seen from behind; an open textbook and a smartphone lie on the desk. Warm golden sunlight pours through the window and a thin beige curtain, casting long light patches on the grey tiled floor. On the left a metal bunk bed with blue bedding. An orange canvas backpack leans against the bed. Warm soft slightly hazy afternoon light.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "reconstructed"
+    },
+    {
+      "label": "商场 · 收银台",
+      "output_file": "pay",
+      "prompt": "The checkout counter of a bright modern smartphone store in a shopping mall, close view from behind the customer. a 19-year-old Chinese female college student with shoulder-length straight black hair, wearing a slate-blue hoodie, stands at a white counter with her back to the viewer and presses her index finger on a dark payment terminal. Across the counter a store clerk in a white shirt and dark navy apron reaches toward the terminal. On the counter lie her old smartphone with a badly cracked screen and a plain white phone box. Behind the clerk, shelves filled with rows of white phone boxes. Soft cool-white lighting, light grey floor.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "reconstructed"
+    },
+    {
+      "label": "学院 302 · 评议会",
+      "output_file": "review",
+      "prompt": "A university administrative meeting room in the daytime. Three staff members sit side by side behind a long dark wooden desk facing the viewer: a woman in a grey suit with long brown hair, a woman with short black hair and glasses in a light blue shirt, and a man in a dark navy jacket; stacks of paper and a small microphone on the desk. On the pale green wall behind them a round wall clock; on the left a window with white venetian blinds. In the foreground, seen from behind, a 19-year-old Chinese female college student with shoulder-length straight black hair in a slate-blue hoodie with an orange canvas backpack stands facing them on a wooden floor. Calm grey-green tones, flat daylight.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "reconstructed"
+    },
+    {
+      "label": "阿树的工作室",
+      "output_file": "studio",
+      "prompt": "A small makeshift video studio. a 19-year-old Chinese female college student with shoulder-length straight black hair, wearing a slate-blue hoodie, sits on a black office chair facing the viewer with her hands folded on her lap and a blank expression. In front of her a ring light on a tripod holds a smartphone; on the left a makeup mirror framed with warm light bulbs. On the right a young man in a black t-shirt with headphones around his neck stands behind a tall desk with an open laptop showing a video editing timeline. A wrinkled white backdrop cloth hangs behind them, black cables lie across the white floor. Cool grey tones with warm bulb light.",
+      "aspect_ratio": "9:20",
+      "area": "2K",
+      "recorded": "reconstructed"
+    }
+  ]
+}

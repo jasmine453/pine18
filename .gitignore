@@ -1,0 +1,14 @@
+**/node_modules/
+.DS_Store
+.env
+.env.*
+*.log
+*.zip
+
+# Local artifacts and separate interest-card project
+/pine18.html
+/HANDOFF.md
+/archive/
+/preview/
+/菠萝18兴趣卡/
+/菠萝18：校园谣言调查.png

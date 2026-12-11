@@ -1,0 +1,617 @@
+[
+ {
+  "file": "mom-001.mp3",
+  "speaker": "mom",
+  "text": "禾禾，到了吗"
+ },
+ {
+  "file": "mom-002.mp3",
+  "speaker": "mom",
+  "text": "别买太贵的"
+ },
+ {
+  "file": "mom-003.mp3",
+  "speaker": "mom",
+  "text": "四千多啊……"
+ },
+ {
+  "file": "mom-004.mp3",
+  "speaker": "mom",
+  "text": "你自己挣的，妈不管你。"
+ },
+ {
+  "file": "mom-005.mp3",
+  "speaker": "mom",
+  "text": "旧的那个也确实该换了"
+ },
+ {
+  "file": "mom-006.mp3",
+  "speaker": "mom",
+  "text": "那就行。"
+ },
+ {
+  "file": "mom-007.mp3",
+  "speaker": "mom",
+  "text": "别乱花钱啊。"
+ },
+ {
+  "file": "mom-008.mp3",
+  "speaker": "mom",
+  "text": "看好了就买，别舍不得。"
+ },
+ {
+  "file": "mom-009.mp3",
+  "speaker": "mom",
+  "text": "你那个手机，妈看着都心疼。"
+ },
+ {
+  "file": "tree-001.mp3",
+  "speaker": "tree",
+  "text": "同学你先别急"
+ },
+ {
+  "file": "tree-002.mp3",
+  "speaker": "tree",
+  "text": "匿名投稿，我们核实不了"
+ },
+ {
+  "file": "tree-003.mp3",
+  "speaker": "tree",
+  "text": "22 点前会处理"
+ },
+ {
+  "file": "tree-004.mp3",
+  "speaker": "tree",
+  "text": "匿名的，真不能说"
+ },
+ {
+  "file": "tree-005.mp3",
+  "speaker": "tree",
+  "text": "不好意思"
+ },
+ {
+  "file": "tree-006.mp3",
+  "speaker": "tree",
+  "text": "同学别激动"
+ },
+ {
+  "file": "tree-007.mp3",
+  "speaker": "tree",
+  "text": "我们也是收到投稿才发的"
+ },
+ {
+  "file": "tree-008.mp3",
+  "speaker": "tree",
+  "text": "那条我删了"
+ },
+ {
+  "file": "tree-009.mp3",
+  "speaker": "tree",
+  "text": "不过同学，截图这种东西，删了也没用"
+ },
+ {
+  "file": "xw-001.mp3",
+  "speaker": "xw",
+  "text": "禾禾，你睡了吗"
+ },
+ {
+  "file": "xw-002.mp3",
+  "speaker": "xw",
+  "text": "树洞上那条……是不是你"
+ },
+ {
+  "file": "xw-003.mp3",
+  "speaker": "xw",
+  "text": "你看这条。"
+ },
+ {
+  "file": "fd-001.mp3",
+  "speaker": "fd",
+  "text": "陈禾，明天上午九点，来一趟学院 302。"
+ },
+ {
+  "file": "fd-002.mp3",
+  "speaker": "fd",
+  "text": "周末也得来，院里急着了解情况。"
+ },
+ {
+  "file": "fd-003.mp3",
+  "speaker": "fd",
+  "text": "网上的事闹得挺大，院里很重视。"
+ },
+ {
+  "file": "fd-004.mp3",
+  "speaker": "fd",
+  "text": "把你的情况说明带上。"
+ },
+ {
+  "file": "str-001.mp3",
+  "speaker": "str",
+  "text": "你是不是江理那个用菠萝18的贫困生"
+ },
+ {
+  "file": "str-002.mp3",
+  "speaker": "str",
+  "text": "出来走两步"
+ },
+ {
+  "file": "mom-010.mp3",
+  "speaker": "mom",
+  "text": "禾禾，你跟妈说实话。"
+ },
+ {
+  "file": "mom-011.mp3",
+  "speaker": "mom",
+  "text": "那个手机……是不是用助学金的钱买的？"
+ },
+ {
+  "file": "mom-012.mp3",
+  "speaker": "mom",
+  "text": "妈就知道。"
+ },
+ {
+  "file": "mom-013.mp3",
+  "speaker": "mom",
+  "text": "你从小记账，妈信你。"
+ },
+ {
+  "file": "mom-014.mp3",
+  "speaker": "mom",
+  "text": "今天店里有人拿手机问我，说我女儿是不是骗助学金。"
+ },
+ {
+  "file": "mom-015.mp3",
+  "speaker": "mom",
+  "text": "我说不是。"
+ },
+ {
+  "file": "mom-016.mp3",
+  "speaker": "mom",
+  "text": "你那手机……是有点贵。"
+ },
+ {
+  "file": "mom-017.mp3",
+  "speaker": "mom",
+  "text": "算了，你自己挣的。好好读书。"
+ },
+ {
+  "file": "mom-018.mp3",
+  "speaker": "mom",
+  "text": "嗯……"
+ },
+ {
+  "file": "mom-019.mp3",
+  "speaker": "mom",
+  "text": "今天店里有人拿手机问我。"
+ },
+ {
+  "file": "mom-020.mp3",
+  "speaker": "mom",
+  "text": "我说不是。但我心里慌。"
+ },
+ {
+  "file": "mom-021.mp3",
+  "speaker": "mom",
+  "text": "你跟妈说实话，妈不怪你。"
+ },
+ {
+  "file": "mom-022.mp3",
+  "speaker": "mom",
+  "text": "钱的事，咱不欠人的。"
+ },
+ {
+  "file": "mom-023.mp3",
+  "speaker": "mom",
+  "text": "你说啥？"
+ },
+ {
+  "file": "mom-024.mp3",
+  "speaker": "mom",
+  "text": "禾禾，你别吓妈。"
+ },
+ {
+  "file": "mom-025.mp3",
+  "speaker": "mom",
+  "text": "妈现在就去借钱，把手机退了。"
+ },
+ {
+  "file": "mom-026.mp3",
+  "speaker": "mom",
+  "text": "你别怕。妈在。"
+ },
+ {
+  "file": "police-001.mp3",
+  "speaker": "police",
+  "text": "什么情况？"
+ },
+ {
+  "file": "police-002.mp3",
+  "speaker": "police",
+  "text": "从哪个平台发出来的？"
+ },
+ {
+  "file": "police-003.mp3",
+  "speaker": "police",
+  "text": "录屏、页面信息、账号，都在。"
+ },
+ {
+  "file": "police-004.mp3",
+  "speaker": "police",
+  "text": "受案了。"
+ },
+ {
+  "file": "police-005.mp3",
+  "speaker": "police",
+  "text": "姑娘，做得对。先留证据，再来报案。"
+ },
+ {
+  "file": "police-006.mp3",
+  "speaker": "police",
+  "text": "能想到留证据的，不多。"
+ },
+ {
+  "file": "police-007.mp3",
+  "speaker": "police",
+  "text": "你这几张截图，证明不了是谁发的，也证明不了什么时候发的。"
+ },
+ {
+  "file": "police-008.mp3",
+  "speaker": "police",
+  "text": "你回去，用录屏或者时间戳把原页面固定下来，再来。"
+ },
+ {
+  "file": "aid-001.mp3",
+  "speaker": "aid",
+  "text": "陈禾同学，你的申请过了。"
+ },
+ {
+  "file": "aid-002.mp3",
+  "speaker": "aid",
+  "text": "公证费减免也备案了。"
+ },
+ {
+  "file": "aid-003.mp3",
+  "speaker": "aid",
+  "text": "以后要公证，在存证里选「公证」就行，不收费。"
+ },
+ {
+  "file": "xw-004.mp3",
+  "speaker": "xw",
+  "text": "禾禾"
+ },
+ {
+  "file": "xw-005.mp3",
+  "speaker": "xw",
+  "text": "你恨不恨那个发帖的人"
+ },
+ {
+  "file": "xw-006.mp3",
+  "speaker": "xw",
+  "text": "嗯……"
+ },
+ {
+  "file": "xw-007.mp3",
+  "speaker": "xw",
+  "text": "我也不知道"
+ },
+ {
+  "file": "xw-008.mp3",
+  "speaker": "xw",
+  "text": "禾禾你别问了"
+ },
+ {
+  "file": "xw-009.mp3",
+  "speaker": "xw",
+  "text": "对不起"
+ },
+ {
+  "file": "xw-010.mp3",
+  "speaker": "xw",
+  "text": "我不该问"
+ },
+ {
+  "file": "str-003.mp3",
+  "speaker": "str",
+  "text": "你妈在好又多超市对吧"
+ },
+ {
+  "file": "str-004.mp3",
+  "speaker": "str",
+  "text": "6栋412对吧"
+ },
+ {
+  "file": "str-005.mp3",
+  "speaker": "str",
+  "text": "今晚别睡太死"
+ },
+ {
+  "file": "mom-027.mp3",
+  "speaker": "mom",
+  "text": "禾禾"
+ },
+ {
+  "file": "mom-028.mp3",
+  "speaker": "mom",
+  "text": "妈今天没去上班"
+ },
+ {
+  "file": "mom-029.mp3",
+  "speaker": "mom",
+  "text": "店里有人在拍妈的照片"
+ },
+ {
+  "file": "mom-030.mp3",
+  "speaker": "mom",
+  "text": "老板让我休息两天"
+ },
+ {
+  "file": "fd-005.mp3",
+  "speaker": "fd",
+  "text": "坐。"
+ },
+ {
+  "file": "fd-006.mp3",
+  "speaker": "fd",
+  "text": "网上的事，院里很重视。助学金是国家的钱，现在舆论都在质疑，我们压力也很大。"
+ },
+ {
+  "file": "fd-007.mp3",
+  "speaker": "fd",
+  "text": "你能不能主动写个申请，说明自愿放弃今年的助学金？"
+ },
+ {
+  "file": "fd-008.mp3",
+  "speaker": "fd",
+  "text": "手机的事，你自己处理一下。息事宁人。"
+ },
+ {
+  "file": "fd-009.mp3",
+  "speaker": "fd",
+  "text": "你才大三。闹大了，对你没好处。"
+ },
+ {
+  "file": "fd-010.mp3",
+  "speaker": "fd",
+  "text": "……行。"
+ },
+ {
+  "file": "fd-011.mp3",
+  "speaker": "fd",
+  "text": "那走程序复核。材料你准备好：银行流水、兼职证明，还有你家里的情况。"
+ },
+ {
+  "file": "fd-012.mp3",
+  "speaker": "fd",
+  "text": "陈禾，我提醒你一句。网上的人不会等你。"
+ },
+ {
+  "file": "fd-013.mp3",
+  "speaker": "fd",
+  "text": "行。你写个情况说明，明天交。"
+ },
+ {
+  "file": "fd-014.mp3",
+  "speaker": "fd",
+  "text": "态度诚恳点。"
+ },
+ {
+  "file": "fd-015.mp3",
+  "speaker": "fd",
+  "text": "这才对。"
+ },
+ {
+  "file": "fd-016.mp3",
+  "speaker": "fd",
+  "text": "你还年轻，以后有的是机会。"
+ },
+ {
+  "file": "xw-011.mp3",
+  "speaker": "xw",
+  "text": "那条……是我投的"
+ },
+ {
+  "file": "xw-012.mp3",
+  "speaker": "xw",
+  "text": "照片也是我拍的"
+ },
+ {
+  "file": "xw-013.mp3",
+  "speaker": "xw",
+  "text": "那天你说，要发给你妈看看"
+ },
+ {
+  "file": "xw-014.mp3",
+  "speaker": "xw",
+  "text": "我助学金没评上"
+ },
+ {
+  "file": "xw-015.mp3",
+  "speaker": "xw",
+  "text": "我妈在服装厂，一个月两千八"
+ },
+ {
+  "file": "xw-016.mp3",
+  "speaker": "xw",
+  "text": "看到你拿二等，我心里……"
+ },
+ {
+  "file": "xw-017.mp3",
+  "speaker": "xw",
+  "text": "我以为你真用了助学金"
+ },
+ {
+  "file": "xw-018.mp3",
+  "speaker": "xw",
+  "text": "好"
+ },
+ {
+  "file": "xw-019.mp3",
+  "speaker": "xw",
+  "text": "我发"
+ },
+ {
+  "file": "xw-020.mp3",
+  "speaker": "xw",
+  "text": "禾禾，谢谢你"
+ },
+ {
+  "file": "xw-021.mp3",
+  "speaker": "xw",
+  "text": "我说"
+ },
+ {
+  "file": "xw-022.mp3",
+  "speaker": "xw",
+  "text": "这是我欠你的"
+ },
+ {
+  "file": "tree-010.mp3",
+  "speaker": "tree",
+  "text": "同学，我是树洞运营"
+ },
+ {
+  "file": "tree-011.mp3",
+  "speaker": "tree",
+  "text": "考虑做个独家专访吗"
+ },
+ {
+  "file": "tree-012.mp3",
+  "speaker": "tree",
+  "text": "你讲讲你的故事，哭一哭，流量费 5000"
+ },
+ {
+  "file": "tree-013.mp3",
+  "speaker": "tree",
+  "text": "你现在这么火，不变现可惜了"
+ },
+ {
+  "file": "tree-014.mp3",
+  "speaker": "tree",
+  "text": "行吧"
+ },
+ {
+  "file": "tree-015.mp3",
+  "speaker": "tree",
+  "text": "那你自己扛着"
+ },
+ {
+  "file": "tree-016.mp3",
+  "speaker": "tree",
+  "text": "对，先签个协议"
+ },
+ {
+  "file": "tree-017.mp3",
+  "speaker": "tree",
+  "text": "明天下午来工作室"
+ },
+ {
+  "file": "anon-001.mp3",
+  "speaker": "anon",
+  "text": "我是树洞的兼职编辑"
+ },
+ {
+  "file": "anon-002.mp3",
+  "speaker": "anon",
+  "text": "我看不下去了"
+ },
+ {
+  "file": "anon-003.mp3",
+  "speaker": "anon",
+  "text": "这条是阿树推给营销号的。按播放量分成"
+ },
+ {
+  "file": "anon-004.mp3",
+  "speaker": "anon",
+  "text": "你这件事，从头到尾就是生意。"
+ },
+ {
+  "file": "anon-005.mp3",
+  "speaker": "anon",
+  "text": "嗯……"
+ },
+ {
+  "file": "anon-006.mp3",
+  "speaker": "anon",
+  "text": "你要干什么"
+ },
+ {
+  "file": "mom-031.mp3",
+  "speaker": "mom",
+  "text": "少写八百，妈心里踏实。"
+ },
+ {
+  "file": "dean-001.mp3",
+  "speaker": "dean",
+  "text": "陈禾，今天叫你来，就是把事情说清楚。"
+ },
+ {
+  "file": "dean-002.mp3",
+  "speaker": "dean",
+  "text": "流水、兼职记录、助学金去向，材料都齐。"
+ },
+ {
+  "file": "dean-003.mp3",
+  "speaker": "dean",
+  "text": "全勤奖那八百块，你主动说了。这个按规定处理。"
+ },
+ {
+  "file": "dean-004.mp3",
+  "speaker": "dean",
+  "text": "助学金按原来的评定发。学院会出通报。"
+ },
+ {
+  "file": "dean-005.mp3",
+  "speaker": "dean",
+  "text": "你的材料，能证明手机是自己买的。"
+ },
+ {
+  "file": "dean-006.mp3",
+  "speaker": "dean",
+  "text": "但事情闹成这样。评议小组决定，助学金先缓一缓，下学期再说。"
+ },
+ {
+  "file": "dean-007.mp3",
+  "speaker": "dean",
+  "text": "陈禾，你也理解一下学院的难处。"
+ },
+ {
+  "file": "dean-008.mp3",
+  "speaker": "dean",
+  "text": "材料不齐。"
+ },
+ {
+  "file": "dean-009.mp3",
+  "speaker": "dean",
+  "text": "评议小组决定：取消你今年的助学金资格。"
+ },
+ {
+  "file": "dean-010.mp3",
+  "speaker": "dean",
+  "text": "你自己写了放弃申请。"
+ },
+ {
+  "file": "dean-011.mp3",
+  "speaker": "dean",
+  "text": "那就这样吧。"
+ },
+ {
+  "file": "xw-023.mp3",
+  "speaker": "xw",
+  "text": "我搬出去了"
+ },
+ {
+  "file": "xw-024.mp3",
+  "speaker": "xw",
+  "text": "你以后……还会理我吗"
+ },
+ {
+  "file": "tree-018.mp3",
+  "speaker": "tree",
+  "text": "放松点。你就当跟朋友聊天。"
+ },
+ {
+  "file": "xw-opening.mp3",
+  "speaker": "xw",
+  "text": "我刚刷到的。你先去看看。"
+ }
+]
